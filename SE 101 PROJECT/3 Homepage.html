@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homepage Wireframe</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 font-sans">
+
+    <nav class="flex items-center justify-between p-4 bg-white shadow-md">
+        <div class="flex items-center space-x-4">
+            <div class="px-4 py-2 border border-gray-300 text-sm font-semibold text-gray-700 hover:bg-gray-100 transition duration-150">
+                Logo
+            </div>
+            <div class="hidden sm:flex space-x-2">
+                <a href="#" class="px-3 py-2 text-sm font-medium text-gray-700 border border-transparent hover:border-gray-300 rounded-md transition duration-150">Products</a>
+                <a href="#" class="px-3 py-2 text-sm font-medium text-gray-700 border border-transparent hover:border-gray-300 rounded-md transition duration-150">Vendors</a>
+                <a href="#" class="px-3 py-2 text-sm font-medium text-gray-700 border border-transparent hover:border-gray-300 rounded-md transition duration-150">How it works</a>
+            </div>
+        </div>
+
+        <div class="flex space-x-2">
+            <button class="px-4 py-2 text-sm font-medium text-gray-700 border border-gray-300 rounded-md hover:bg-gray-100 transition duration-150">
+                Login
+            </button>
+            <button class="px-4 py-2 text-sm font-medium text-white bg-blue-600 border border-blue-600 rounded-md shadow-sm hover:bg-blue-700 transition duration-150">
+                Register
+            </button>
+        </div>
+    </nav>
+
+    <main class="container mx-auto p-4 md:p-8 mt-6">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+
+            <div class="bg-white p-6 border border-gray-200 shadow-lg rounded-lg">
+                <div class="w-full h-64 mb-6 bg-gray-100 border border-gray-300 flex items-center justify-center text-lg text-gray-500">
+                    Hero Illustration
+                </div>
+                
+                <p class="mb-6 text-sm text-gray-600">
+                    Connect cafe owners with quality vendors. Discover, compare, and partner.
+                </p>
+
+                <div class="flex flex-col sm:flex-row space-y-3 sm:space-y-0 sm:space-x-3">
+                    <button class="px-6 py-3 text-base font-semibold text-white bg-green-500 rounded-md shadow-md hover:bg-green-600 transition duration-150">
+                        Explore Products
+                    </button>
+                    <button class="px-6 py-3 text-base font-semibold text-gray-700 bg-gray-200 border border-gray-300 rounded-md shadow-md hover:bg-gray-300 transition duration-150">
+                        Become a Vendor
+                    </button>
+                </div>
+            </div>
+
+            <div class="bg-white p-6 border border-gray-200 shadow-lg rounded-lg">
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mb-6">
+                    <div class="p-4 border border-gray-300 text-center text-sm font-medium bg-gray-50">Stat</div>
+                    <div class="p-4 border border-gray-300 text-center text-sm font-medium bg-gray-50">Stat</div>
+                    <div class="p-4 border border-gray-300 text-center text-sm font-medium bg-gray-50">Stat</div>
+                    <div class="p-4 border border-gray-300 text-center text-sm font-medium bg-gray-50">Stat</div>
+                </div>
+
+                <div class="w-full h-64 bg-gray-100 border border-gray-300 p-4 text-gray-500 text-sm">
+                    This space is reserved for feature highlights, testimonials, or other key content related to the stats above.
+                </div>
+            </div>
+
+        </div>
+    </main>
+</body>
+</html>

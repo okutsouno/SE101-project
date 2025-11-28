@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Reports Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 font-sans p-8">
+    
+    <div class="container mx-auto max-w-7xl bg-white p-6 border border-gray-200 shadow-lg rounded-lg">
+
+        <div class="flex items-center justify-between border-b border-gray-200 pb-4 mb-6">
+            <h1 class="text-xl md:text-2xl font-semibold text-gray-800">Reports</h1>
+            
+            <div class="px-4 py-2 border border-dashed border-gray-400 text-sm text-gray-600 bg-white">
+                Date Range
+            </div>
+        </div>
+
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+            
+            <div class="bg-gray-50 p-6 border border-gray-200 shadow-sm flex items-center justify-center text-lg font-medium text-gray-700 h-24">
+                Total Sales
+            </div>
+            
+            <div class="bg-gray-50 p-6 border border-gray-200 shadow-sm flex items-center justify-center text-lg font-medium text-gray-700 h-24">
+                New Users
+            </div>
+            
+            <div class="bg-gray-50 p-6 border border-gray-200 shadow-sm flex items-center justify-center text-lg font-medium text-gray-700 h-24">
+                Requests
+            </div>
+            
+            <div class="bg-gray-50 p-6 border border-gray-200 shadow-sm flex items-center justify-center text-lg font-medium text-gray-700 h-24">
+                Approvals
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-8">
+            
+            <div class="bg-gray-50 p-6 border border-dashed border-gray-400 shadow-sm h-72 flex items-center justify-center text-lg text-gray-500">
+                Sales Chart
+            </div>
+            
+            <div class="bg-gray-50 p-6 border border-dashed border-gray-400 shadow-sm h-72 flex items-center justify-center text-lg text-gray-500">
+                Requests by Status
+            </div>
+        </div>
+
+        <div class="mt-8">
+            <h2 class="text-xl font-semibold text-gray-800 mb-4 border-b border-gray-200 pb-2">Notes</h2>
+            <div class="bg-gray-50 p-6 border border-dashed border-gray-400 shadow-sm h-48 flex items-center justify-center text-lg text-gray-500">
+                <p>Admin notes and observations can be recorded here.</p>
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>

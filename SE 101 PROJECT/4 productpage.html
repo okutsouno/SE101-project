@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Listing Page</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 font-sans">
+    
+    <div class="container mx-auto p-4 md:p-8">
+
+        <div class="flex mb-6 border border-gray-300 bg-white">
+            <input type="text" placeholder="Search products..." 
+                   class="flex-grow p-3 focus:outline-none text-gray-700 text-sm">
+            <button class="px-6 py-3 bg-gray-200 text-gray-700 font-semibold hover:bg-gray-300 transition duration-150 border-l border-gray-300">
+                Search
+            </button>
+        </div>
+
+        <div class="flex flex-col lg:flex-row gap-6">
+
+            <aside class="lg:w-1/4 w-full bg-white shadow-lg rounded-lg h-fit sticky top-4">
+                <div class="p-4 space-y-4">
+                    
+                    <div class="border border-gray-300 p-3 font-medium text-gray-700 hover:bg-gray-50 cursor-pointer">Category</div>
+                    <div class="border border-gray-300 p-3 font-medium text-gray-700 hover:bg-gray-50 cursor-pointer">Price Range</div>
+                    <div class="border border-gray-300 p-3 font-medium text-gray-700 hover:bg-gray-50 cursor-pointer">Rating</div>
+                    <div class="border border-gray-300 p-3 font-medium text-gray-700 hover:bg-gray-50 cursor-pointer">Delivery</div>
+                    
+                    <button class="w-full py-3 mt-4 bg-blue-600 text-white font-bold rounded-md shadow-md hover:bg-blue-700 transition duration-150">
+                        Apply Filters
+                    </button>
+                </div>
+            </aside>
+
+            <main class="lg:w-3/4 w-full">
+                <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
+
+                    <div class="bg-white border border-gray-200 shadow-md rounded-lg p-4">
+                        <div class="w-full h-32 mb-3 bg-gray-100 border border-dashed border-gray-400 flex items-center justify-center text-sm text-gray-500">
+                            Product Image
+                        </div>
+                        
+                        <h3 class="text-base font-semibold text-gray-900 mb-1">Product Name</h3>
+                        
+                        <div class="flex items-center justify-between mt-2">
+                            <div class="flex items-center text-sm text-gray-700 space-x-2">
+                                <span class="font-bold text-lg text-green-600">$</span>
+                                <span class="px-2 py-1 bg-gray-200 rounded-full text-xs font-medium">Category</span>
+                            </div>
+
+                            <button class="px-4 py-2 text-sm font-medium text-blue-600 border border-blue-600 rounded-md hover:bg-blue-50 transition duration-150">
+                                Details
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white border border-gray-200 shadow-md rounded-lg p-4">
+                        <div class="w-full h-32 mb-3 bg-gray-100 border border-dashed border-gray-400 flex items-center justify-center text-sm text-gray-500">
+                            Product Image
+                        </div>
+                        
+                        <h3 class="text-base font-semibold text-gray-900 mb-1">Product Name</h3>
+                        
+                        <div class="flex items-center justify-between mt-2">
+                            <div class="flex items-center text-sm text-gray-700 space-x-2">
+                                <span class="font-bold text-lg text-green-600">$</span>
+                                <span class="px-2 py-1 bg-gray-200 rounded-full text-xs font-medium">Category</span>
+                            </div>
+
+                            <button class="px-4 py-2 text-sm font-medium text-blue-600 border border-blue-600 rounded-md hover:bg-blue-50 transition duration-150">
+                                Details
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="bg-white border border-gray-200 shadow-md rounded-lg p-4">
+                        <div class="w-full h-32 mb-3 bg-gray-100 border border-dashed border-gray-400 flex items-center justify-center text-sm text-gray-500">
+                            Product Image
+                        </div>
+                        
+                        <h3 class="text-base font-semibold text-gray-900 mb-1">Product Name</h3>
+                        
+                        <div class="flex items-center justify-between mt-2">
+                            <div class="flex items-center text-sm text-gray-700 space-x-2">
+                                <span class="font-bold text-lg text-green-600">$</span>
+                                <span class="px-2 py-1 bg-gray-200 rounded-full text-xs font-medium">Category</span>
+                            </div>
+
+                            <button class="px-4 py-2 text-sm font-medium text-blue-600 border border-blue-600 rounded-md hover:bg-blue-50 transition duration-150">
+                                Details
+                            </button>
+                        </div>
+                    </div>
+                    <div class="bg-white border border-gray-200 shadow-md rounded-lg p-4">
+                        <div class="w-full h-32 mb-3 bg-gray-100 border border-dashed border-gray-400 flex items-center justify-center text-sm text-gray-500">
+                            Product Image
+                        </div>
+                        
+                        <h3 class="text-base font-semibold text-gray-900 mb-1">Product Name</h3>
+                        
+                        <div class="flex items-center justify-between mt-2">
+                            <div class="flex items-center text-sm text-gray-700 space-x-2">
+                                <span class="font-bold text-lg text-green-600">$</span>
+                                <span class="px-2 py-1 bg-gray-200 rounded-full text-xs font-medium">Category</span>
+                            </div>
+
+                            <button class="px-4 py-2 text-sm font-medium text-blue-600 border border-blue-600 rounded-md hover:bg-blue-50 transition duration-150">
+                                Details
+                            </button>
+                        </div>
+                    </div>
+                    <div class="bg-white border border-gray-200 shadow-md rounded-lg p-4">
+                        <div class="w-full h-32 mb-3 bg-gray-100 border border-dashed border-gray-400 flex items-center justify-center text-sm text-gray-500">
+                            Product Image
+                        </div>
+                        
+                        <h3 class="text-base font-semibold text-gray-900 mb-1">Product Name</h3>
+                        
+                        <div class="flex items-center justify-between mt-2">
+                            <div class="flex items-center text-sm text-gray-700 space-x-2">
+                                <span class="font-bold text-lg text-green-600">$</span>
+                                <span class="px-2 py-1 bg-gray-200 rounded-full text-xs font-medium">Category</span>
+                            </div>
+
+                            <button class="px-4 py-2 text-sm font-medium text-blue-600 border border-blue-600 rounded-md hover:bg-blue-50 transition duration-150">
+                                Details
+                            </button>
+                        </div>
+                    </div>
+                    <div class="bg-white border border-gray-200 shadow-md rounded-lg p-4">
+                        <div class="w-full h-32 mb-3 bg-gray-100 border border-dashed border-gray-400 flex items-center justify-center text-sm text-gray-500">
+                            Product Image
+                        </div>
+                        
+                        <h3 class="text-base font-semibold text-gray-900 mb-1">Product Name</h3>
+                        
+                        <div class="flex items-center justify-between mt-2">
+                            <div class="flex items-center text-sm text-gray-700 space-x-2">
+                                <span class="font-bold text-lg text-green-600">$</span>
+                                <span class="px-2 py-1 bg-gray-200 rounded-full text-xs font-medium">Category</span>
+                            </div>
+
+                            <button class="px-4 py-2 text-sm font-medium text-blue-600 border border-blue-600 rounded-md hover:bg-blue-50 transition duration-150">
+                                Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </main>
+
+        </div>
+    </div>
+</body>
+</html>
